@@ -1,0 +1,41 @@
+{
+  "name": "envshield",
+  "version": "0.1.0",
+  "description": "Encrypt .env values in place. Commit to git. No SaaS required.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "envshield": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "encryption",
+    "secrets",
+    "security",
+    "aes-256-gcm",
+    "git",
+    "environment-variables"
+  ],
+  "author": "Zhiyuan Wang",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

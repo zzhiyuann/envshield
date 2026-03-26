@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.envshield/keys/
+*.key
+.env
+.env.*
+!.env.example
+.claude/
+.agent-memory
+.agent-memory-index.md
+PRODUCT-SPEC.md
+RESEARCH-BRIEF.md
