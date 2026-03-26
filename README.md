@@ -2,9 +2,9 @@
 
 **Encrypt .env values in place. Commit to git. No SaaS required.**
 
-[![npm version](https://img.shields.io/npm/v/envshield.svg)](https://www.npmjs.com/package/envshield)
-[![license](https://img.shields.io/npm/l/envshield.svg)](./LICENSE)
-[![tests](https://img.shields.io/github/actions/workflow/status/zzhiyuann/envshield/ci.yml?label=tests)](https://github.com/zzhiyuann/envshield/actions)
+[![license](https://img.shields.io/github/license/zzhiyuann/envshield)](./LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 
 ---
 
